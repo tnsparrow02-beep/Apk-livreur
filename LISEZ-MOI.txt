@@ -1,0 +1,12 @@
+INSTALLATION (une seule fois)
+1. github.com > cree un compte gratuit > New repository > nom "tournee" > Private > Create.
+2. "uploading an existing file" > glisse TOUS les fichiers de ce dossier (package.json, capacitor.config.json, dossier src, dossier .github).
+   ATTENTION: le dossier ".github" est cache sur beaucoup de telephones/PC. S'il n'apparait pas:
+   - Add file > Create new file > tape exactement:  .github/workflows/build.yml
+   - copie-colle le contenu de build-yml-a-copier.txt > Commit changes.
+3. Onglet Actions > "Build APK" > attends 5 a 8 minutes (rond vert = reussi).
+4. Clique l'execution > Artifacts > tournee-apk > telecharge > decompresse > installe app-debug.apk
+   (Android demande d'autoriser l'installation depuis cette source).
+
+MISE A JOUR DE L'APP
+Remplace src/index.html sur GitHub, le build se relance tout seul.
